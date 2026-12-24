@@ -31,7 +31,7 @@ const client = new Client({
 client.once(Events.ClientReady, (c) => {
   console.log(`Logged in as ${c.user.tag} (ID: ${c.user.id})`);
   console.log(`Connected to ${c.guilds.cache.size} server(s)`);
-  c.user.setActivity('verifikasi anggota', { type: ActivityType.Watching });
+  c.user.setActivity('verifikasi Role ', { type: ActivityType.Playing });
 });
 
 // Tombol verifikasi
@@ -51,7 +51,7 @@ client.on(Events.InteractionCreate, async (i) => {
     };
 
     const roleId = loadConfig()[guild.id];
-    if (!roleId) return await dm(embed('❌ Role verifikasi belum diatur. Minta admin jalankan `!setup @role`.', MERAH));
+    if (!roleId) return await dm(embed('❌ Role verifikasi belum diatur. Minta admin Untuk men set up Role`.', MERAH));
 
     const role = guild.roles.cache.get(roleId);
     if (!role) return await dm(embed('❌ Role tidak ditemukan di server. Minta admin jalankan `!setup @role` ulang.', MERAH));
