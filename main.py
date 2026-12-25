@@ -122,7 +122,7 @@ def stop_attack(ip, port):
 # ==================== DISCORD BOT ====================
 intents = discord.Intents.default()
 intents.guilds = True
-intents.guild_members = True
+intents.members = True  # FIX: sebelumnya guild_members (invalid di discord.py v2)
 intents.guild_messages = True
 intents.message_content = True
 
