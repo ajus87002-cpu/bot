@@ -1,7 +1,7 @@
 {
   "name": "bot-verif",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": { "start": "node index.js" },
-  "dependencies": { "discord.js": "^14" }
+  "main": "index.py",
+  "scripts": { "start": "python index.py" },
+  "dependencies": { "discord.py": "^14" }
 }
