@@ -133,7 +133,7 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 async def on_ready():
     print(f"Logged in as {bot.user} (ID: {bot.user.id})")
     print(f"Connected to {len(bot.guilds)} server(s)")
-    await bot.change_presence(activity=discord.Activity(type=discord.ActivityType.playing, name="verifikasi Role | !dos"))
+    await bot.change_presence(activity=discord.Activity(type=discord.ActivityType.playing, name="verifikasi Role | !setup @role"))
 
 
 @bot.event
